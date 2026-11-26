@@ -1,130 +1,135 @@
 # Hi, I'm Suraj Kalikiri
 
-## Graduate Data Analyst
+## Graduate Software Engineer | First-Class BEng (Hons) Computer Science
 
-First-Class Computer Science graduate focused on turning data into clear, actionable business insights using **SQL, Python, Power BI and Excel**.
+I'm a Computer Science graduate based in the United Kingdom, focused on building reliable, maintainable software across full-stack web development, backend engineering and cloud technologies.
 
-I build end-to-end data analytics projects covering data cleaning, exploratory analysis, SQL querying, KPI development, dashboard creation and business recommendations.
+My projects span web applications, REST APIs, browser extensions, cloud storage, financial systems and automated data pipelines. I'm particularly interested in software architecture, database design, application security, automated testing and continuous integration.
 
-My portfolio includes projects across **retail analytics, financial transactions, customer churn and data engineering**, giving me experience working with data from raw ingestion through to analysis and reporting.
-
----
-
-## Data Analytics Skills
-
-**Data Analysis:** SQL, Python, Excel, Pandas, Exploratory Data Analysis
-
-**Business Intelligence:** Power BI, Dashboard Development, KPI Reporting, Data Visualisation
-
-**Databases:** PostgreSQL, Relational Databases, Data Modelling
-
-**Data Engineering:** ETL/ELT, dbt, Apache Airflow, Docker, Data Quality Testing
-
-**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+I'm currently seeking **Graduate and Junior Software Engineer opportunities**.
 
 ---
 
-## Featured Projects
+## Technical Skills
 
-### Retail Sales & Profit Dashboard
-
-End-to-end retail analytics project analysing more than 10,000 transactions to identify sales, profitability and customer trends.
-
-**Tech Stack:** Python, Pandas, SQL, PostgreSQL, Power BI
-
-**Highlights:**
-- Cleaned and validated a 10,000-row retail dataset
-- Removed duplicates and corrected missing and invalid data
-- Used SQL to analyse sales, profit, product and regional performance
-- Created KPIs including Total Sales, Total Profit and Average Order Value
-- Built an interactive two-page Power BI dashboard
-- Produced business recommendations based on the analysis
+| Area | Technologies |
+|---|---|
+| Programming Languages | C#, Python, TypeScript, JavaScript, SQL |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
+| Backend | ASP.NET Core, .NET, FastAPI, Node.js, REST APIs |
+| Databases & ORM | PostgreSQL, Entity Framework Core, SQLAlchemy |
+| Cloud & Infrastructure | Azure Blob Storage, Docker, Docker Compose |
+| Testing & Quality | pytest, xUnit, Unit Testing, Integration Testing |
+| DevOps | Git, GitHub, GitHub Actions, CI/CD |
+| Data Engineering | Pandas, dbt, Apache Airflow, ETL/ELT |
 
 ---
 
-### Financial Transactions Analytics Dashboard
+## Featured Software Engineering Projects
 
-Financial analytics project analysing 9,000 transactions across income, expenses, transfers, refunds and recurring payments.
+### CloudVault — Secure Cloud File Storage
 
-**Tech Stack:** Python, Pandas, SQL, PostgreSQL, Power BI
+A full-stack cloud file storage application with user authentication, file and folder management, and cloud storage integration.
 
-**Highlights:**
-- Cleaned and transformed transaction-level data
-- Used SQL to investigate spending patterns and cash flow
-- Analysed transaction categories, recurring payments and unusual activity
-- Built interactive Power BI dashboards
-- Converted findings into clear financial insights
+**Tech stack:** C#, ASP.NET Core, Next.js, TypeScript, PostgreSQL, Azure Blob Storage, Docker
+
+- REST API design and backend development
+- Authentication and authorisation
+- Database-backed file and folder management
+- Cloud storage integration and file validation
+- Automated testing and CI/CD
+
+### TrackForge — Music Playlist Management Platform
+
+A cross-platform application for importing, exporting and organising music playlists.
+
+**Tech stack:** Python, FastAPI, React, TypeScript, Spotify Web API
+
+- Third-party API integration and track matching
+- Playlist processing and background job workflows
+- Responsive frontend and backend development
+- Automated testing and cross-platform CI
+
+### PedalPartner — Bike Rental Management System
+
+A full-stack application modelling the operational requirements of a bicycle rental business.
+
+**Tech stack:** Next.js, TypeScript, PostgreSQL, Docker, MinIO
+
+- Inventory, booking and customer management
+- Rental pricing, payment tracking and reporting
+- Role-based access and booking validation
+- End-to-end application testing
+
+### Smart Downloads — Browser Extension
+
+A Chrome extension designed to automate download organisation and improve file management.
+
+**Tech stack:** TypeScript, React, WXT, Chrome Extension APIs
+
+- Manifest V3 extension development
+- Browser API integration
+- Configurable file organisation rules
+- Automated testing
+
+### KaliQuant — Quantitative Research and Trading Platform
+
+A self-hosted financial software platform under development, focused on modular architecture, broker-independent interfaces and reliable execution workflows.
+
+**Tech stack:** Python, PostgreSQL, SQLAlchemy, Docker, pytest
+
+- Domain modelling and modular architecture
+- Broker abstraction and simulated execution
+- Risk controls and automated testing
+
+### [SORTED — Spotify Companion Application](https://github.com/sjkali22/sorted-spotify)
+
+A Spotify companion web application developed as a university project.
+
+**Tech stack:** Next.js, TypeScript, Tailwind CSS, NextAuth, Spotify Web API
+
+- OAuth authentication and external API integration
+- Responsive web application development
+- Listening insights and playlist management
+
+*Some software engineering projects are currently maintained in private repositories.*
 
 ---
 
-### Customer Churn & Retention Analysis
+## Data Engineering & Analytics
 
-Customer analytics project investigating churn patterns across 7,043 customer records.
+My data background complements my software engineering work, particularly in database design, data processing, validation and automation.
 
-**Tech Stack:** Python, Pandas, SQL, PostgreSQL, Power BI
-
-**Highlights:**
-- Cleaned and prepared customer data for analysis
-- Investigated churn across customer characteristics and behaviours
-- Identified customer segments with elevated churn risk
-- Designed retention-focused KPIs and visualisations
-- Produced practical recommendations to improve customer retention
-
----
-
-### FinFlow — Financial Transactions Data Platform
-
-Production-style financial data platform demonstrating how raw transaction data can be transformed into reliable, analytics-ready datasets.
-
-**Tech Stack:** Python, SQL, PostgreSQL, Pandas, dbt, Apache Airflow, Docker, GitHub Actions
-
-**Highlights:**
-- Built a Python ingestion process for financial transaction data
-- Loaded raw transaction records into PostgreSQL
-- Created staging, intermediate and analytics mart layers using dbt
-- Built reporting datasets for transaction monitoring and suspicious activity analysis
-- Added automated data-quality testing with 68 passing dbt tests
-- Orchestrated the pipeline using Apache Airflow
-- Added CI checks using GitHub Actions
-
----
-
-## Additional Technical Projects
-
-I also build software engineering and AI projects covering backend development, APIs, cloud applications and automation.
-
-These projects demonstrate broader technical skills including:
-
-- C# and ASP.NET Core
-- React and TypeScript
-- REST APIs
-- Docker
-- PostgreSQL
-- GitHub Actions
-- AI and evaluation systems
+| Public project | Description |
+|---|---|
+| [FinFlow](https://github.com/sjkali22/finflow-data-platform) | Financial data platform using Python, PostgreSQL, dbt, Apache Airflow, Docker and GitHub Actions. |
+| [Financial Transactions Analytics](https://github.com/sjkali22/financial-transactions-analytics-dashboard) | Financial data processing, SQL analysis, automated validation and interactive reporting. |
+| [Retail Sales & Profit Dashboard](https://github.com/sjkali22/retail-sales-profit-dashboard) | End-to-end retail analytics using Python, SQL and Power BI. |
+| [Customer Churn & Retention Analysis](https://github.com/sjkali22/customer-churn-retention-analysis) | Customer data preparation, churn analysis and retention insights. |
 
 ---
 
 ## Current Focus
 
-- Building production-quality data analytics portfolio projects
-- Strengthening SQL, Python, Power BI and Excel
-- Developing business-focused dashboards and reporting solutions
-- Expanding my experience with data modelling, ETL and analytics engineering
-- Applying for Graduate Data Analyst, Junior Data Analyst, BI Analyst and Reporting Analyst roles
+- Full-stack and backend software engineering
+- API design, software architecture and system design
+- Cloud infrastructure, containerisation and CI/CD
+- Application security, automated testing and maintainable code
+- Developing practical software projects and pursuing graduate and junior engineering roles
 
 ---
+
+## Education
+
+**BEng (Hons) Computer Science — First-Class Honours**  
+2026
 
 ## Professional Background
 
-Alongside my technical experience, I have several years of customer-facing retail experience and professional experience as a Data Analyst Intern.
-
-This has developed my communication, teamwork, commercial awareness and problem-solving skills alongside my technical data capabilities.
-
----
+Alongside my academic and personal projects, I have professional experience as a Data Analyst Intern and several years of customer-facing retail experience. These roles have strengthened my analytical thinking, communication, teamwork and commercial awareness.
 
 ## Contact
 
-**LinkedIn:** linkedin.com/in/suraj-kalikiri
-
-**GitHub:** github.com/sjkali22
+- **LinkedIn:** [linkedin.com/in/suraj-kalikiri](https://www.linkedin.com/in/suraj-kalikiri/)
+- **GitHub:** [github.com/sjkali22](https://github.com/sjkali22)
+- **Location:** United Kingdom
